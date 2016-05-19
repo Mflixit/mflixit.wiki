@@ -1,3 +1,4 @@
+Website Monitering
 Server Monitoring
 Network Monitoring
 Log Monitoring
@@ -15,3 +16,6 @@ Network Moniter should include ping times to varioouus servers, internal and ext
 logs:
 put em all in one place.
 visualize/filter logs in html. mb graph too.
+
+Server Monitor Service
+UptimeRobot
