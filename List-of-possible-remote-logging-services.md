@@ -17,9 +17,18 @@ logs:
 put em all in one place.
 visualize/filter logs in html. mb graph too.
 
-Server Monitor Service
+https://docs.google.com/spreadsheets/d/1gsenj3APlecY657789r4u3r3R6O2Lo43TTPkIiGafp8/edit?usp=sharing
 UptimeRobot
 
 
 
 moniter.us or monitis
+
+ op5
+
+http://www.happyapps.io/
+
+http://pcp.io/
+
+https://www.nagios.org/
+
