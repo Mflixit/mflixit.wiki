@@ -34,4 +34,4 @@ they windows iso dont activate in a vm if u use it on the host
 oh yea you gotta run services as a user, not as the local system cuse thye aint got acess to protected file shares
 
 
-
+problem with netowkr order ios that emby requires it cuse it takes the ip from first lan everytime. the real problem is that windows fileshare is looking at network one, and FOR SOME REASON ISNT FAILING OVER TO network 2
