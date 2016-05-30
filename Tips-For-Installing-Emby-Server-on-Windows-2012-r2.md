@@ -9,8 +9,8 @@ Enable and Autostart the following 4 services (by searching for "services")
 
 DNS Client
 Fucntion smthg smthg
-the thrid oone
 spss and discovery
+upnp device host
 
 
 In advanced file and printer sharing, under current network, "radio button turn on file and printer sharing", 
