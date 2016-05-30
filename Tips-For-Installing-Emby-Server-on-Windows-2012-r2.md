@@ -28,3 +28,9 @@ Disable file sharing on external nic and disable WHAT? on internal
 disable-reenable to access a network share you can see but not access
 
 
+they windows iso dont activate in a vm if u use it on the host
+
+oh yea you gotta run services as a user, not as the local system cuse thye aint got acess to protected file shares
+
+
+
