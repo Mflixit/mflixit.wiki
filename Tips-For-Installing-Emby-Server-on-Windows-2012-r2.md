@@ -1,0 +1,30 @@
+Tips For Installing Emby Server on Windows 2012 r2
+Emby on Windows in Virtualbox on Windows
+
+windows server 2012 is locked down by default, more so than windows 7.
+
+IE add excpetions as they popup
+
+Enable and Autostart the following 4 services (by searching for "services")
+
+DNS Client
+Fucntion smthg smthg
+the thrid oone
+spss and discovery
+
+
+In advanced file and printer sharing, under current network, "radio button turn on file and printer sharing", 
+AFTER editing the local security policy?
+Check firewall for filesharing?
+Change setting to allow user to change network location? or was that necessary?
+
+
+Allow rule through firewall?
+Change NIC prioity?
+Change preferred network order with the ALT key
+
+Disable file sharing on external nic and disable WHAT? on internal
+
+disable-reenable to access a network share you can see but not access
+
+
