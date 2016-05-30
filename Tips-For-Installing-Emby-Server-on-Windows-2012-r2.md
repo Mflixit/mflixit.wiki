@@ -27,6 +27,7 @@ Disable file sharing on external nic and disable WHAT? on internal
 
 disable-reenable to access a network share you can see but not access
 
+cmd as admin slmgr.vbs /rearm
 
 they windows iso dont activate in a vm if u use it on the host
 
