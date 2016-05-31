@@ -23,3 +23,5 @@ it doesnt not survive a restart
 disable/look for netowrk/ renebale works SOMETIMES
 
 poor performence after opening server manager
+
+alloq network discovery in firewall?
