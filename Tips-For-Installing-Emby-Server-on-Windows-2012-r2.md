@@ -38,3 +38,6 @@ problem with netowkr order ios that emby requires it cuse it takes the ip from f
 
 disable mukltichannel smb?
 tried on the client no work
+
+
+hmm maybe network location is important, as its public on the vm and private on the host
