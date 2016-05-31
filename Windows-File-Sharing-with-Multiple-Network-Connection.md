@@ -27,3 +27,5 @@ poor performence after opening server manager
 alloq network discovery in firewall?
 
 it was alreadty allow
+
+i got it working after chaning nothing. now i will restart.
