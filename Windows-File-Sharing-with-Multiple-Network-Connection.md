@@ -4,6 +4,9 @@ Emby MUST have the external network set as the FIRST perfered network, so that i
 
 but when i do this, file shareing no work. i suspect becuase windows is paying attention to the network perfered order, and failing to fail over, which is frustrating because filesharing is not even installed on the first network.
 
+i moved networks to private still no work
+
+removed discovery mapper from frist nic, not related to fielshinrg
 
 
 
