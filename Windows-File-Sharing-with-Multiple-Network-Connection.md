@@ -29,3 +29,5 @@ alloq network discovery in firewall?
 it was alreadty allow
 
 i got it working after chaning nothing. now i will restart.
+
+servermanager makes computer hang and boot rdp
