@@ -1,0 +1,17 @@
+The Emby server has an internal network and an external network. The internal network is to GET files, and then SEND them over the external network.
+
+Emby MUST have the external network set as the FIRST perfered network, so that it REPORTS its ip correctly to clients
+
+but when i do this, file shareing no work. i suspect becuase windows is paying attention to the network perfered order, and failing to fail over, which is frustrating because filesharing is not even installed on the first network.
+
+
+
+
+Here is my obersations
+
+
+it randomly works after not working after ten minutes
+
+it doesnt not survive a restart
+
+disable/look for netowrk/ renebale works SOMETIMES
