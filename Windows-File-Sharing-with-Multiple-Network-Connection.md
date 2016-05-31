@@ -10,7 +10,8 @@ but when i do this, file shareing no work. i suspect becuase windows is paying a
 Here is my obersations
 
 
-it randomly works after not working after ten minutes
+
+it randomly works after not working after ten minutes, then after a period of time and poor performence it goes back to not working
 
 it doesnt not survive a restart
 
