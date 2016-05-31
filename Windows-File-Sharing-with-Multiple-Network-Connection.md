@@ -10,6 +10,7 @@ removed discovery mapper from frist nic, not related to fielshinrg
 
 uninstalling and reinstalling client had no effect, oddly shwoing other workgroupd pc
 
+we know emby carea about perfered order, but does it care about priority nuimbers? no. does fuile sharing?
 
 Here is my obersations
 
