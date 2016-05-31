@@ -12,7 +12,7 @@ removed discovery mapper from frist nic, not related to fielshinrg
 
 Here is my obersations
 
-
+workgroup is problem? mublepe domains? switch to domain?
 
 it randomly works after not working after ten minutes, then after a period of time and poor performence it goes back to not working
 
