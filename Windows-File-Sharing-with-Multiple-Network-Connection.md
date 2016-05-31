@@ -46,4 +46,4 @@ this time it worked on first boot, waiting 20 mints before first login
 
 but again, opening almost anything, this time chrome and start, booted me from rdp
 
-changed the power palnon the host now everyting works. leaving for work, shold work wheni get home. nope, it was set as networks2 as perfered order, so mb it never worked
+changed the power palnon the host now everyting works. leaving for work, shold work wheni get home. nope, it was set as networks2 as perfered order, so mb it never worked, nope yes it does work even afte a reboot with networks in corect order, or any order really,.
