@@ -37,3 +37,5 @@ reset and didnt work when came back onoline
 almost any activy\ty boots rdp
 
 i reset the vm and disabled/re enabled the network1 and it works (even after log out and log in). lets test a reboot.
+
+when te file sharing works, it get booted from rdp due to system hanging from almost any aacticy, ths time chrome
