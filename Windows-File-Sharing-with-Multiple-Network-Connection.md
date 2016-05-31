@@ -43,3 +43,5 @@ when te file sharing works, it get booted from rdp due to system hanging from al
 double check the power plan serttings
 
 this time it worked on first boot, waiting 20 mints before first login
+
+but again, opening almost anything, this time chrome and start, booted me from rdp
