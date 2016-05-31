@@ -8,6 +8,7 @@ i moved networks to private still no work
 
 removed discovery mapper from frist nic, not related to fielshinrg
 
+uninstalling and reinstalling client had no effect, oddly shwoing other workgroupd pc
 
 
 Here is my obersations
