@@ -21,3 +21,5 @@ it randomly works after not working after ten minutes, then after a period of ti
 it doesnt not survive a restart
 
 disable/look for netowrk/ renebale works SOMETIMES
+
+poor performence after opening server manager
