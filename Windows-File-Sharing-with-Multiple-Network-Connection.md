@@ -25,3 +25,5 @@ disable/look for netowrk/ renebale works SOMETIMES
 poor performence after opening server manager
 
 alloq network discovery in firewall?
+
+it was alreadty allow
