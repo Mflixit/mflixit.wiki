@@ -45,3 +45,5 @@ double check the power plan serttings
 this time it worked on first boot, waiting 20 mints before first login
 
 but again, opening almost anything, this time chrome and start, booted me from rdp
+
+changed the power palnon the host now everyting works. leaving for work, shold work wheni get home.
