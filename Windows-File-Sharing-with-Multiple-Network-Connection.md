@@ -33,3 +33,5 @@ i got it working after chaning nothing. now i will restart.
 servermanager makes computer hang and boot rdp
 
 reset and didnt work when came back onoline
+
+almost any activy\ty boots rdp
