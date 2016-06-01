@@ -75,3 +75,5 @@ i should mention i see other workgroup computers even when the windows network c
 i never ran sysprep cuse i didnt have tools installed?
 
 still nto working so i am gonna leave it be and focus on win2016 its pretty bare minimum now, im installing tools and making a snapshot
+
+seems like i do need to run sysprep first then clone.
