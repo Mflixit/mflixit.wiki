@@ -58,3 +58,4 @@ why is there 1.7 gb of udates ona 2 day old iso from technet
 
 learn the differen ce be3twwen filesharing and advanced filesharing
 
+windows update hangs at 0.0, is because of license reset? prolly not
