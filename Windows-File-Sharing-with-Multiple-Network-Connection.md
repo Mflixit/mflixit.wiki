@@ -67,3 +67,7 @@ lets see how it fails this time
 ampther option is to have faith in networlk locations and set them differently
 
 oh shit 2016 works out of the box
+
+did not survivie the reboot (i added some cores too)
+
+i should mention i see other workgroup computers even when the windows network comnnection is disabled, as in netowrk2
