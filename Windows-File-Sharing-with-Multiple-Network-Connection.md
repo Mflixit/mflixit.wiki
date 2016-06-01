@@ -49,3 +49,7 @@ but again, opening almost anything, this time chrome and start, booted me from r
 changed the power palnon the host now everyting works. leaving for work, shold work wheni get home. nope, it was set as networks2 as perfered order, so mb it never worked, nope yes it does work even afte a reboot with networks in corect order, or any order really,.
 
 when i got home from work, it was working, one hour later it didnt work, with no change.
+
+imina try windows update
+
+and after that doesnt work im gonna try setting protiry conflicting with perferbimnding oprder
