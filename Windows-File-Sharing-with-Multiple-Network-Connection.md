@@ -65,3 +65,5 @@ then 1 more update did work
 lets see how it fails this time
 
 ampther option is to have faith in networlk locations and set them differently
+
+oh shit 2016 works out of the box
