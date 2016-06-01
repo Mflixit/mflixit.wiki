@@ -55,3 +55,6 @@ imina try windows update
 and after that doesnt work im gonna try setting protiry conflicting with perferbimnding oprder
 
 why is there 1.7 gb of udates ona 2 day old iso from technet
+
+learn the differen ce be3twwen filesharing and advanced filesharing
+
