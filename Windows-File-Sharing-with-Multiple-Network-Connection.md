@@ -80,3 +80,5 @@ seems like i do need to run sysprep first then clone, and vbox tools donest help
 
 
 with windows server 2016 emby needs to run as admin, not as local service.
+
+also the problem of reporting the wrong adress is ffixed if it keeps the one adress it sees at first login?
