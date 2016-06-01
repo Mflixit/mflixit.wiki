@@ -73,3 +73,5 @@ did not survivie the reboot (i added some cores too)
 i should mention i see other workgroup computers even when the windows network comnnection is disabled, as in netowrk2
 
 i never ran sysprep cuse i didnt have tools installed?
+
+still nto working so i am gonna leave it be and focus on win2016 its pretty bare minimum now, im installing tools and making a snapshot
