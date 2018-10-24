@@ -1,4 +1,9 @@
 **Website**
+windows private vm
+ubuntu private vm
+windows public vm (aws lightsail)
+ubuntu public vm (aws lightsail)***
+
 Wordpress multisite: subdomains
 Lets encrypt wordpress
 change login page
