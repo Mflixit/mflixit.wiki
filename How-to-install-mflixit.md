@@ -1,5 +1,9 @@
 **Website**
+
 windows private vm
+
+bitnami wordpress multisite page isnt working on fresh install
+
 ubuntu private vm
 windows public vm (aws lightsail)
 ubuntu public vm (aws lightsail)***
