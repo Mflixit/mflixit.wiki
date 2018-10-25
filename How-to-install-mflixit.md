@@ -6,8 +6,7 @@ bitnami wordpress multisite broken on fresh install
 
 ## ubuntu private vm
 
-works,but gotta configure notepadd++ to edit stuff, broken on fresh install
-
+works,but gotta configure notepadd++ to edit stuff, broken on fresh install (requires key, comes with password)
 
 windows public vm (aws lightsail)
 ubuntu public vm (aws lightsail)***
