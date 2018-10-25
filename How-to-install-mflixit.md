@@ -1,10 +1,14 @@
-**Website**
+### **Website**
 
-windows private vm
+## windows private vm
 
 bitnami wordpress multisite page isnt working on fresh install
 
-ubuntu private vm
+## ubuntu private vm
+
+works,but gotta configure notepadd++ to edit stuff
+
+
 windows public vm (aws lightsail)
 ubuntu public vm (aws lightsail)***
 
