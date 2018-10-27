@@ -9,7 +9,10 @@ bitnami wordpress multisite broken on fresh install
 works,but gotta configure notepadd++ to edit stuff, broken on fresh install (requires key, comes with password)
 
 windows public vm (aws lightsail)
-ubuntu public vm (aws lightsail)***
+## # ## ubuntu public vm (aws lightsail)***
+
+https://lightsail.aws.amazon.com/ls/webapp/home/instances
+
 
 Wordpress multisite: subdomains
 Lets encrypt wordpress
