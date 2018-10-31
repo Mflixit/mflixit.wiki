@@ -15,6 +15,8 @@ https://lightsail.aws.amazon.com/ls/webapp/home/instances
 
 https://docs.bitnami.com/general/apps/wordpress-multisite/
 
+cat ./bitnami_credentials
+
 Wordpress multisite: subdomains
 Lets encrypt wordpress
 change login page
