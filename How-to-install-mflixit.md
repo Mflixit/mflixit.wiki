@@ -13,6 +13,7 @@ windows public vm (aws lightsail)
 
 https://lightsail.aws.amazon.com/ls/webapp/home/instances
 
+https://docs.bitnami.com/general/apps/wordpress-multisite/
 
 Wordpress multisite: subdomains
 Lets encrypt wordpress
