@@ -17,6 +17,9 @@ https://docs.bitnami.com/general/apps/wordpress-multisite/
 
 cat ./bitnami_credentials
 
+https://docs.bitnami.com/aws/how-to/generate-install-lets-encrypt-ssl/
+
+
 Wordpress multisite: subdomains
 Lets encrypt wordpress
 change login page
