@@ -33,9 +33,8 @@ separate login pages
 lets encrypt emby [lets encrypt emby](https://github.com/hatharry/emby.letsencrypt)
 
 **Users**
-Emby powershell api
-or
 emby ldap plugin
 wordpress ldap
+ldap server
 custom wordpress ldap
 
