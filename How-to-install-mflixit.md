@@ -30,7 +30,7 @@ separate login pages
 
 
 **Emby**
-lets encrypt emby
+lets encrypt emby [lets encrypt emby](https://github.com/hatharry/emby.letsencrypt)
 
 **Users**
 Emby powershell api
