@@ -21,6 +21,14 @@ cat ./bitnami_credentials
 
 https://docs.bitnami.com/aws/how-to/generate-install-lets-encrypt-ssl/
 
+install paid memberships pro plugin
+
+establish sftp with notepad++ and cyberduck
+
+upload paid membership pro plugins from github
+
+
+
 
 Wordpress multisite: subdomains
 Lets encrypt wordpress
