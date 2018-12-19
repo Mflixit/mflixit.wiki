@@ -27,7 +27,7 @@ establish sftp with notepad++ and cyberduck
 
 upload paid membership pro plugins from github
 
-
+setup wordpress with stmp email
 
 
 Wordpress multisite: subdomains
