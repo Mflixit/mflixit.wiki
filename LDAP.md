@@ -39,3 +39,12 @@ CREATE THE FOLLOWING PHP FILES:
 CONNECT TO LDAP SERVER
 
 ADD USER
+
+
+Once done configure ldap plugin for jellyfin and or emby
+
+here is emby config for user search string
+(uid={0})
+
+i think the zero is a wildcard
+
