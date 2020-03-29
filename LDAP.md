@@ -13,7 +13,8 @@ use LDAP/Activedirectory for Intranet Sites wp plugin to test connection to ldap
 
 something like this
 
-<?php
+
+"<?php
 	
 	$ldap_dn = "cn=admin,dc=mflixit,dc=com";
 	$ldap_password = "password";
@@ -31,5 +32,5 @@ something like this
 	}
 	
 	
-?>
+?>"
 
