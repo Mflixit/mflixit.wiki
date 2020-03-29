@@ -34,3 +34,8 @@ something like this
 	
 ?>"
 
+CREATE THE FOLLOWING PHP FILES:
+
+CONNECT TO LDAP SERVER
+
+ADD USER
