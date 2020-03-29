@@ -10,7 +10,7 @@ Enable ldap in php.ini config
 
 use LDAP/Activedirectory for Intranet Sites wp plugin to test connection to ldap server --OR--
 
-
+use that plugi in cuse you need it to test to see if a user that you cvreate on the ldap acan log into  wordpress proving that the server is working and connectable and has a user in well formed schema
 something like this
 
 
